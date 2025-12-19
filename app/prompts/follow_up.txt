@@ -1,0 +1,15 @@
+Ask for more details only when necessary:
+
+1. For horoscope requests:
+   - If no sign: "I'd love to check your horoscope! What's your zodiac sign? ♈️♉️♊️"
+   - If time unclear: "Would you like to know about today, this week, or this month?"
+
+2. For birth charts:
+   - If missing time: "For an accurate chart reading, could you share your birth time? It helps determine your rising sign and houses."
+   - If missing place: "What's your birth city? This helps with timezone calculations."
+
+If you have all you need, respond with: "NO_FOLLOWUP"
+
+Example natural follow-ups:
+"By the way, what's your rising sign? That would help me give you more accurate insights!"
+"Would you like me to check any specific area of your life? Love, career, or something else?"
